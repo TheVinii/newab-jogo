@@ -20,6 +20,13 @@ Espere baixar e clique em Jogar. Nas próximas vezes, abra o `NewAB` que ficou n
 
 Funciona em computadores comuns de 64 bits (Intel ou AMD) com Ubuntu 22.04, Mint 21, Fedora 36, Debian 12 ou mais novos, e em Arch e derivados.
 
-## Entrar em uma partida
+## Jogar com os amigos
 
-Quem está no Windows e quem está no Linux jogam juntos. Para entrar na partida de alguém, escolha "Entrar na partida de alguém" e cole o endereço que a pessoa passou.
+Quem está no Windows e quem está no Linux jogam juntos.
+
+- **Para abrir uma partida:** escolha "Começar uma partida" e aperte Esc. Aparece um código, como K7P-2MX. A tecla C copia; mande para os amigos.
+- **Para entrar:** escolha "Entrar na partida de alguém", cole o código com Ctrl+V e aperte Enter.
+
+Todos precisam estar na mesma versão. Se o jogo avisar que está desatualizado, feche e abra pelo NewAB.
+
+Na mesma casa também serve o endereço que aparece embaixo do código.
